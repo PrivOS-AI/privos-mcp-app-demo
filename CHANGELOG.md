@@ -4,6 +4,13 @@ This project follows [Semantic Versioning](https://semver.org/). Each marketplac
 must equal `privos-app.json.version` and `package.json.version`; change both release notes and metadata
 in one commit.
 
+## [2.17.19] - 2026-12-22
+
+### Security
+
+- Bump proxy-addr (2.0.8, GHSA-jqcg-44mw-7w3h), body-parser (2.4.0, GHSA-27r3-jxmh-p828, with its qs dependency
+  6.17.2) and ws (8.23.4, pong-flood DoS) to patched versions; no code change.
+
 ## [2.17.18] - 2026-10-13
 
 ### Security
